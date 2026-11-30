@@ -1,6 +1,6 @@
 # 📊 Relatório de Contribuições do Projeto
 
-**Última atualização:** 23/11/2026 00:16
+**Última atualização:** 30/11/2026 00:16
 
 ---
 
@@ -15,13 +15,13 @@
 | LeticiaOliAquino      |        37 |       812 |       301 |         24 |             24 |               9 |
 | Martha Beatriz        |        85 |      5661 |      4149 |         56 |             73 |               8 |
 | Omar Martins          |        42 |      3581 |      1188 |         78 |             23 |              14 |
-| github-actions[bot]   |       111 |       958 |       923 |          3 |            111 |               1 |
+| github-actions[bot]   |       112 |       964 |       929 |          3 |            112 |               1 |
 | github-classroom[bot] |         1 |      2152 |         0 |         45 |              1 |              13 |
 
 
 ## 📅 Contribuições Semanais (Todo o Semestre)
 
-**2026-11-16**: github-actions[bot]: 1
+**2026-11-16**: github-actions[bot]: 2
 
 **2026-11-02**: github-actions[bot]: 1
 
@@ -62,8 +62,6 @@
 **2026-06-22**: github-actions[bot]: 1
 
 **2026-06-15**: github-actions[bot]: 1
-
-**2026-06-08**: Alice: 2, Alice Abreu: 1, github-actions[bot]: 2
 
 
 
